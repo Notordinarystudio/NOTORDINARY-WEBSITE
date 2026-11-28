@@ -190,10 +190,11 @@ def p_servizio(s):
     indice = SEZ(T('<ul><li><a href="#esigenza">L\'esigenza</a></li><li><a href="#attivita">Cosa facciamo</a></li><li><a href="#come">Come si lavora</a></li><li><a href="#consegne">Cosa consegniamo</a></li><li><a href="#progetti">Progetti</a></li><li><a class="in-evidenza" href="#contatto">Come partire</a></li></ul>'), cls="indice")
     return [
         SEZ(C(C(briciole(("/", "Home"), ("/servizi/", "Servizi"), (None, s["nome"])), P(s["nome"], "occhiello"), H(s["titolo"], "h1", "t-xl"), P(s["sommario"], "sommario"),
-                azioni(PRIMARIO("#contatto"), BTN("Guarda un progetto", "#progetti", "btn btn--freccia")), cls="pila"),
-              IMG(s["img"], s["img_alt"], "capo__img" + (" capo__img--largo" if s.get("img_largo") else "")), cls="capo__griglia"), cls="capo"),
+                azioni(BTN("Chiama " + S["telefono_mostrato"], TEL), BTN("Guarda un progetto", "#progetti", "btn btn--freccia")), cls="pila"),
+              C(H("Parlaci del tuo progetto", "h2", "t-s"), P("Ti risponde una persona del team."), modulo("Servizio: " + s["nome"] + " (modulo in alto)", s["nome"]), cls="modulo-capo"), cls="capo__griglia"), cls="capo"),
         indice,
-        SEZ(C(C(P("L'esigenza tipica", "occhiello"), H(s["esigenza_titolo"]), cls="pila"),
+        SEZ(C(C(P("L'esigenza tipica", "occhiello"), H(s["esigenza_titolo"]),
+                IMG(s["img"], s["img_alt"], "capo__img" + (" capo__img--largo" if s.get("img_largo") else "")), cls="pila"),
               C(T("".join("<p>%s</p>" % p for p in s["esigenza"]), "testo"),
                 C(H("Questo servizio fa per te se", "h3", "t-s"), UL(s["segnali"]), cls="porta"), cls="pila"), cls="due"), eid="esigenza"),
         SEZ(intest(P("Le attività", "occhiello"), H("Cosa facciamo")), voci(s["attivita"]), galleria_reel() if s.get("galleria") else None, cls="fascia fascia--nera", eid="attivita"),
@@ -334,7 +335,7 @@ def p_contatti():
 def m_testata():
     c = SEZ(C(IMG("logo-nos-black.webp", "Not Ordinary Studio", link="/"),
               T('<a href="/">Not Ordinary Studio<small>Comunicazione e marketing · Mirandola</small></a>', "marchio__nome"), cls="marchio"),
-            C(W("nav-menu", "", menu=STATO["menu"]["slug"], layout="horizontal", align_items="end", pointer="underline", dropdown="tablet", toggle="burger", full_width="stretch", submenu_icon={"value": "", "library": ""}),
+            C(W("nav-menu", "", menu=STATO["menu"]["slug"], layout="horizontal", align_items="end", pointer="underline", dropdown="tablet", toggle="burger", full_width="stretch"),
               PRIMARIO(), cls="testata__nav"), cls="testata", sticky="top", sticky_on=["desktop", "tablet", "mobile"], z_index=50)
     return [c]
 
