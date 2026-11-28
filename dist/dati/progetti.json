@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "identita-nos",
+    "titolo": "Not Ordinary Studio",
+    "sotto": "La pecora nera: identità, galleria e contenuti dello studio",
+    "tipo": "Progetto interno",
+    "img": "gregge-banner.webp",
+    "img_alt": "Una pecora nera con il segno fucsia in mezzo a un gregge bianco",
+    "servizi": [
+      "branding-grafica",
+      "social-media-management",
+      "siti-web-ecommerce"
+    ],
+    "breve": "Il nostro primo cliente siamo stati noi. Un'idea sola, la pecora nera, applicata a marchio, sito, social, t-shirt e calendario dell'avvento.",
+    "pubblicabile": true
+  },
+  {
+    "slug": "pico-hotel-il-fianchetto",
+    "titolo": "Pico Hotel e Il Fianchetto",
+    "sotto": "Identità, sito, contenuti e inaugurazione nello stesso incarico",
+    "tipo": "Ospitalità · Mirandola",
+    "img": null,
+    "servizi": [
+      "branding-grafica",
+      "siti-web-ecommerce",
+      "foto-video",
+      "social-media-management"
+    ],
+    "breve": "Un solo incarico per quattro lavori che di solito vanno a fornitori diversi: identità, sito, contenuti e inaugurazione.",
+    "pubblicabile": true,
+    "bozza": true
+  },
+  {
+    "slug": null,
+    "titolo": "IRCA Group",
+    "sotto": "Scheda in preparazione",
+    "tipo": "Candidato",
+    "img": null,
+    "servizi": [],
+    "breve": "[DA CONFERMARE: settore, attività seguite e materiali pubblicabili]",
+    "pubblicabile": false
+  },
+  {
+    "slug": null,
+    "titolo": "Cantina Ventiventi",
+    "sotto": "Scheda in preparazione",
+    "tipo": "Candidato",
+    "img": null,
+    "servizi": [],
+    "breve": "[DA CONFERMARE: settore, attività seguite e materiali pubblicabili]",
+    "pubblicabile": false
+  },
+  {
+    "slug": null,
+    "titolo": "Sommet et Neige",
+    "sotto": "Scheda in preparazione",
+    "tipo": "Candidato",
+    "img": null,
+    "servizi": [],
+    "breve": "[DA CONFERMARE: settore, attività seguite e materiali pubblicabili]",
+    "pubblicabile": false
+  }
+]
