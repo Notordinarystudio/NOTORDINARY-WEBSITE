@@ -67,3 +67,24 @@ Il sito attuale usa già WordPress con Elementor, WPForms, Rank Math, LiteSpeed 
 | Nota di anteprima | Pulsante in basso a sinistra | Rimuovere `.nota-anteprima` e tutte le voci `B("…")` prima della pubblicazione |
 
 Non verificato: comportamento su Safari iOS reale e punteggi Lighthouse. Le verifiche fatte sono su Chromium a 1360 px e 390 px: nessuno scorrimento orizzontale, nessun errore in console, invio del modulo e tracciamento provati sulla pagina Social Media Management.
+
+## Versione WordPress sullo staging (Elementor Pro + Hello Elementor)
+
+Il sito è pubblicato su `staging.notordinarystudio.it` come pagine Elementor con widget nativi (titoli, testi, immagini, pulsanti, video, modulo).
+
+- `elementor/build_elementor.py` genera e aggiorna pagine e modelli tramite le API di WordPress, partendo da `content.py`. `elementor/stato.json` tiene gli ID.
+- `elementor/nos.css` è il CSS personalizzato del kit (Impostazioni sito → CSS personalizzato). Vale solo per gli elementi con classe `nos`.
+- `elementor/backup/` contiene la copia delle pagine e dei modelli esistenti prima delle modifiche.
+
+Modifiche fatte allo staging:
+- Nuova home (pagina «Home», impostata come pagina iniziale). La vecchia resta pubblicata su `/home/`.
+- Riutilizzate e rinominate le pagine vuote: Servizi, Social media management, Branding, Website & e-commerce, Produzione contenuti, Not ordinary studio (ora `/studio/`).
+- Vecchia pagina Contatti spostata in bozza come `contatti-vecchia`. Vecchi modelli di testata e piede messi in bozza.
+- Nuovi modelli Theme Builder «NOS 2026 · Testata» e «NOS 2026 · Piede», nuovo menu «NOS 2026».
+- Non toccate: `/il-team/`, `/podcast/`, `/si/`.
+
+Da fare a mano in WordPress:
+- Provare l'invio del modulo: le richieste vanno a info@notordinarystudio.it e nelle «Submissions» di Elementor. Non ho inviato prove.
+- Servizi, progetti e persone sono pagine, non tipi di contenuto personalizzati.
+- Il font dei titoli (Archivo) è incorporato nel CSS perché WordPress rifiuta il caricamento dei file font.
+- Togliere la nota «Anteprima» (widget HTML in fondo al piede) e le voci «Da confermare» prima di andare online.
