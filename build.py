@@ -215,7 +215,7 @@ def home():
 </div></section>
 
 <section class="fascia" aria-labelledby="h-servizi"><div class="wrap">
-  <div class="intest"><p class="occhiello">Servizi</p><h2 class="t-l" id="h-servizi">Sette servizi. Funzionano da soli, e meglio insieme.</h2>
+  <div class="intest"><p class="occhiello">Servizi</p><h2 class="t-l" id="h-servizi">Otto servizi. Funzionano da soli, e meglio insieme.</h2>
     <p class="sommario">Ogni servizio ha la sua pagina: cosa facciamo, come si lavora insieme, cosa ti consegniamo.</p></div>
   <ul class="servizi-lista">{"".join(riga_servizio(s) for s in SERVIZI)}</ul>
   <div class="azioni" style="margin-top:32px"><a class="btn freccia" href="servizi.html">Come scegliere il servizio giusto </a></div>
@@ -253,6 +253,7 @@ def servizi_indice():
         ("Voglio più richieste o più vendite, in tempi misurabili", "meta-google-ads"),
         ("Devo fare o rifare il sito, o aprire uno shop online", "siti-web-ecommerce"),
         ("Voglio farmi trovare su Google e scrivere ai miei contatti", "seo-contenuti-email"),
+               ("Voglio un podcast aziendale fatto bene", "podcast"),
     ]
     righe = "".join(f'<li><h3 class="t-s">«{q}»</h3><p><a class="link freccia" href="{url_servizio(s)}">Parti da {SV[s]["nome"]} </a></p></li>' for q, s in orienta)
     combo = [
@@ -267,7 +268,7 @@ def servizi_indice():
         f'<a class="tag" href="{url_servizio(x)}" style="text-decoration:none">{SV[x]["nome"]}</a>' for x in ss) + "</div></div>" for t, ss, d in combo)
     corpo = f'''<section class="capo"><div class="wrap"><div class="intest" style="margin:0">{briciole(("index.html", "Home"), (None, "Servizi"))}
   <h1 class="t-xl">{cerchi('Da quale esigenza <span class="cerchio">parti</span>?')}</h1>
-  <p class="sommario">Seguiamo la comunicazione delle aziende dalla strategia alla produzione, fino alla gestione continuativa. Qui trovi i sette servizi e un modo rapido per capire quale risponde alla tua esigenza.</p></div></div></section>
+  <p class="sommario">Seguiamo la comunicazione delle aziende dalla strategia alla produzione, fino alla gestione continuativa. Qui trovi gli otto servizi e un modo rapido per capire quale risponde alla tua esigenza.</p></div></div></section>
 <section class="fascia fascia--carta fascia--stretta" aria-labelledby="h-orienta"><div class="wrap">
   <div class="intest"><h2 class="t-l" id="h-orienta">Se ti riconosci in una di queste frasi</h2></div>
   <ul class="elenco-attivita">{righe}<li><h3 class="t-s">«Non mi ritrovo in nessuna»</h3><p><a class="link freccia" href="contatti.html">Scrivici: capiamo insieme da dove partire </a></p></li></ul>

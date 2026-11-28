@@ -219,7 +219,8 @@
   "progetti/pico-hotel-il-fianchetto": 2925,
   "servizi/strategia-consulenza": 2926,
   "servizi/meta-google-ads": 2929,
-  "servizi/seo-contenuti-email": 2931
+  "servizi/seo-contenuti-email": 2931,
+  "servizi/podcast": 2687
  },
  "modelli": {
   "header": 2918,
@@ -237,6 +238,7 @@
   2938,
   2939,
   2940,
+  2947,
   2941
  ]
 }

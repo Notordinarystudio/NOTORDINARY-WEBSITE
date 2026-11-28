@@ -739,5 +739,117 @@
     ],
     "progetti": [],
     "invito": "Mandaci il tuo sito. Ti diciamo cosa sistemeremmo per primo."
+  },
+  {
+    "slug": "podcast",
+    "nome": "Podcast",
+    "img": "quadro-cena.webp",
+    "img_largo": true,
+    "img_alt": "L'Ultima Cena reinterpretata con pecore nere attorno a un tavolo, dalla galleria NOS",
+    "breve": "Ideiamo, registriamo e montiamo il podcast della tua azienda, in audio e in video, con le clip per i social.",
+    "titolo": "Il podcast della tua azienda, dall'idea alla <span class=\"cerchio\">pubblicazione</span>.",
+    "sommario": "Definiamo il format, prepariamo le puntate, registriamo, montiamo e pubblichiamo. Da ogni puntata ricaviamo anche le clip per i social.",
+    "meta": "Produzione podcast per aziende: format, registrazione audio e video, montaggio, pubblicazione e clip per i social. Studio a Mirandola, Modena.",
+    "esigenza_titolo": "Hai cose da dire, e un post non basta per dirle.",
+    "esigenza": [
+      "La tua azienda ha competenze, storie e persone che in un reel da trenta secondi non entrano. Un podcast ti dà il tempo di spiegarle e di far sentire chi sei.",
+      "Farlo bene però richiede metodo: un format che regga più puntate, una registrazione pulita, un montaggio curato e qualcuno che lo pubblichi con regolarità."
+    ],
+    "segnali": [
+      "Vuoi farti riconoscere come voce esperta nel tuo settore.",
+      "Hai clienti, fornitori o collaboratori interessanti da intervistare.",
+      "Cerchi contenuti lunghi da cui ricavare materiale per i social."
+    ],
+    "attivita": [
+      [
+        "Format e linea editoriale",
+        "Definiamo tema, pubblico, durata, frequenza e struttura delle puntate."
+      ],
+      [
+        "Nome e identità",
+        "Titolo, copertina e grafiche del podcast, coerenti con l'identità della tua azienda."
+      ],
+      [
+        "Scalette e ospiti",
+        "Prepariamo la scaletta di ogni puntata e le domande per gli ospiti."
+      ],
+      [
+        "Registrazione",
+        "Registriamo audio e, quando previsto, video. [DA CONFERMARE: dove si registra: in studio da noi, in azienda o in entrambi i modi]"
+      ],
+      [
+        "Montaggio",
+        "Puliamo l'audio, montiamo la puntata e aggiungiamo sigla e titoli."
+      ],
+      [
+        "Clip per i social",
+        "Da ogni puntata ricaviamo clip verticali per Instagram e Facebook."
+      ],
+      [
+        "Pubblicazione",
+        "Carichiamo le puntate sulle piattaforme concordate, con titoli e descrizioni. [DA CONFERMARE: piattaforme su cui pubblicate: per esempio Spotify, Apple Podcasts, YouTube]"
+      ],
+      [
+        "Lettura dei risultati",
+        "Ti mostriamo ascolti e visualizzazioni, e cosa cambiamo nelle puntate successive."
+      ]
+    ],
+    "passi": [
+      [
+        "Idea e format",
+        "Ci racconti perché vuoi un podcast e a chi vuoi parlare. Ti proponiamo format e piano delle puntate."
+      ],
+      [
+        "Puntata di prova",
+        "Registriamo una prima puntata per mettere a punto ritmo, durata e resa."
+      ],
+      [
+        "Calendario",
+        "Fissiamo le date di registrazione, raggruppando più puntate nella stessa giornata quando conviene."
+      ],
+      [
+        "Montaggio e approvazione",
+        "Ricevi la puntata montata e le clip. Niente esce senza il tuo via libera."
+      ],
+      [
+        "Pubblicazione",
+        "Pubblichiamo la puntata e programmiamo le clip sui social."
+      ],
+      [
+        "Risultati",
+        "A scadenze concordate guardiamo i dati insieme e decidiamo come proseguire."
+      ]
+    ],
+    "consegne": [
+      "Documento di format e piano delle puntate",
+      "Copertina e grafiche del podcast",
+      "Puntate montate, in audio e in video quando previsto",
+      "Clip verticali per i social",
+      "Puntate pubblicate sulle piattaforme concordate",
+      "Report di ascolti e visualizzazioni"
+    ],
+    "extra_titolo": "Solo audio, o anche video?",
+    "extra": [
+      [
+        "Solo audio",
+        "Più semplice da produrre e da registrare, anche a distanza. Adatto a chi punta sull'ascolto in auto o in cuffia."
+      ],
+      [
+        "Audio e video",
+        "La stessa puntata esce anche su YouTube e fornisce le clip per i social. Richiede riprese, luci e un montaggio più lungo."
+      ],
+      [
+        "Dentro un progetto continuativo",
+        "Il podcast può entrare nel piano editoriale insieme a social, blog e newsletter, con le stesse giornate di produzione."
+      ]
+    ],
+    "perimetro": "Numero e durata delle puntate, presenza del video, numero di clip, sigla e musiche dipendono dal perimetro concordato. [DA CONFERMARE: servizi podcast effettivamente offerti dallo studio e attrezzatura disponibile]",
+    "collegati": [
+      "foto-video",
+      "social-media-management",
+      "branding-grafica"
+    ],
+    "progetti": [],
+    "invito": "Raccontaci di cosa vorresti parlare e a chi. Ti diciamo che format avrebbe senso."
   }
 ]

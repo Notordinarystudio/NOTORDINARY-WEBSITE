@@ -129,7 +129,7 @@ def p_home():
                    P("Food, moda, allestimenti, ospitalità. Qui sotto alcuni frame dalle nostre produzioni e i primi due casi raccontati per intero.", "sommario")),
             galleria_reel(), C(*[scheda_progetto(p) for p in PROGETTI[:2]], cls="progetti-griglia"),
             azioni(BTN("Guarda i progetti", "/progetti/", "btn btn--freccia")), cls="fascia fascia--nera"),
-        SEZ(intest(P("Servizi", "occhiello"), H("Sette servizi. Funzionano da soli, e meglio insieme."),
+        SEZ(intest(P("Servizi", "occhiello"), H("Otto servizi. Funzionano da soli, e meglio insieme."),
                    P("Ogni servizio ha la sua pagina: cosa facciamo, come si lavora insieme, cosa ti consegniamo.", "sommario")),
             lista_servizi(SERVIZI), azioni(BTN("Come scegliere il servizio giusto", "/servizi/", "btn btn--freccia"))),
         SEZ(C(C(P("Studio e team", "occhiello"), H("Parli con le persone che lavorano al tuo progetto."),
@@ -146,7 +146,8 @@ def p_servizi():
     orienta = [("Non so cosa stia funzionando e cosa no", "strategia-consulenza"), ("La mia immagine non è coerente, o è da rifare", "branding-grafica"),
                ("Voglio profili social seguiti con costanza", "social-media-management"), ("Mi servono foto o video dell'azienda, dei prodotti, di un evento", "foto-video"),
                ("Voglio più richieste o più vendite, in tempi misurabili", "meta-google-ads"), ("Devo fare o rifare il sito, o aprire uno shop online", "siti-web-ecommerce"),
-               ("Voglio farmi trovare su Google e scrivere ai miei contatti", "seo-contenuti-email")]
+               ("Voglio farmi trovare su Google e scrivere ai miei contatti", "seo-contenuti-email"),
+               ("Voglio un podcast aziendale fatto bene", "podcast")]
     righe = [C(H("«%s»" % q, "h3", "t-s"), BTN("Parti da " + SV[s]["nome"], u_serv(s), "vai vai--link"), cls="voce") for q, s in orienta]
     righe.append(C(H("«Non mi ritrovo in nessuna»", "h3", "t-s"), BTN("Scrivici: capiamo insieme da dove partire", "/contatti/", "vai vai--link"), cls="voce"))
     combo = [("Apri un'attività o lanci un marchio", ["branding-grafica", "siti-web-ecommerce", "foto-video", "social-media-management"],
@@ -158,7 +159,7 @@ def p_servizi():
     combo_c = C(*[C(H(t, "h3", "t-m"), P(d), T("<p>" + "".join('<a class="tag" href="%s">%s</a>' % (u_serv(x), SV[x]["nome"]) for x in ss) + "</p>", "tags"), cls="porta") for t, ss, d in combo], cls="tre")
     return [
         SEZ(intest(briciole(("/", "Home"), (None, "Servizi")), H('Da quale esigenza <span class="cerchio">parti</span>?', "h1", "t-xl"),
-                   P("Seguiamo la comunicazione delle aziende dalla strategia alla produzione, fino alla gestione continuativa. Qui trovi i sette servizi e un modo rapido per capire quale risponde alla tua esigenza.", "sommario")), cls="capo"),
+                   P("Seguiamo la comunicazione delle aziende dalla strategia alla produzione, fino alla gestione continuativa. Qui trovi gli otto servizi e un modo rapido per capire quale risponde alla tua esigenza.", "sommario")), cls="capo"),
         SEZ(intest(H("Se ti riconosci in una di queste frasi")), C(*righe, cls="elenco-attivita"), cls="fascia fascia--stretta fascia--carta"),
         SEZ(intest(H("I servizi")), lista_servizi(SERVIZI)),
         SEZ(intest(P("Come lavorano insieme", "occhiello"), H("Quasi nessun progetto usa un servizio solo."),
